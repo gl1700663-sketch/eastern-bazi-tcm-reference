@@ -1,38 +1,43 @@
-# Open Reference: Classical BaZi Day Masters & Modern TCM Food Thermal Energetics
+# A field guide to two easily confused labels in Chinese cultural references
 
-An open, plain-English quick-reference repository bridging classical East Asian frameworks with everyday modern questions.
+Use this README when you need to identify a Day Master in a Four Pillars chart or describe the culinary classification of a café drink. The two tables work independently. A birth chart cannot tell you what to eat.
 
-> Disclosure: Educational reference maintained by the creator of PillarsAtlas and WarmQiAtlas. TCM food energetics is for general wellness education (not medical advice); BaZi is a traditional cultural and self-reflection framework (not financial, medical, or legal advice).
+**Disclosure.** This free reference is maintained by the team behind PillarsAtlas and WarmQiAtlas, with AI assistance. It covers cultural terminology and non-medical food descriptions. The examples contain no personal birth information.
 
----
+## Table 1 · Reading a Day stem
 
-## 1. Classical BaZi (Four Pillars) — Why the 12-Animal Zodiac Is Only 1/8 of a Chart
+Find the column labeled **Day** on your chart. Copy the Heavenly Stem from that column. If a chart places the stems above the branches, you want the upper cell. Use the heading even if the chart reads from right to left.
 
-In traditional Four Pillars of Destiny (BaZi), the familiar 12-animal Chinese Zodiac represents only the **Birth Year Branch** (1 of 8 characters). Real chart analysis begins with the **Day Master** (the Heavenly Stem of your Birth Day) evaluated against your **Birth Month seasonal climate** (*Qiong Tong Bao Jian* method).
+| Stem | Character | Phase | Polarity |
+|---|---|---|---|
+| Jia | 甲 | Wood | Yang |
+| Yi | 乙 | Wood | Yin |
+| Bing | 丙 | Fire | Yang |
+| Ding | 丁 | Fire | Yin |
+| Wu | 戊 | Earth | Yang |
+| Ji | 己 | Earth | Yin |
+| Geng | 庚 | Metal | Yang |
+| Xin | 辛 | Metal | Yin |
+| Ren | 壬 | Water | Yang |
+| Gui | 癸 | Water | Yin |
 
-| Element | Yang Stem (Archetype) | Yin Stem (Archetype) |
+**Practice.** A partial chart has 甲 in the Day stem cell and a Tiger label in the Month branch cell. The table gives Jia, Yang Wood. The branch supplies a separate seasonal detail. Compare the [Jia Wood in Yin entry](https://pillarsatlas.com/atlas/jia-wood-yin/).
+
+**Common error.** A chart marked “Yin” might be referring to the Tiger branch, 寅. The same romanized spelling can refer to the polarity 陰. Preserve the character and the column heading in your notes. A label copied without its field can reverse the meaning of a lookup.
+
+## Table 2 · Reading a café entry
+
+These are short descriptions of how WarmQiAtlas organizes selected recipes. The left column identifies the serving. The last column describes the site's editorial vocabulary. It has no diagnostic use.
+
+| Serving | Check the recipe for | Culinary label |
 |---|---|---|
-| **Wood** | Jia Wood (Tall Tree) | Yi Wood (Flexible Vine) |
-| **Fire** | Bing Fire (Midday Sun) | Ding Fire (Lantern Flame) |
-| **Earth** | Wu Earth (Mountain) | Ji Earth (Fertile Garden Soil) |
-| **Metal** | Geng Metal (Forged Steel) | Xin Metal (Refined Jewelry) |
-| **Water** | Ren Water (Ocean) | Gui Water (Morning Mist) |
+| Hot black coffee | Espresso or brewed coffee, served hot | Warm |
+| Oat milk latte | Oat milk and coffee | Neutral |
+| Peppermint herbal tea | Peppermint leaf | Cool |
+| Chilled sparkling water | Plain carbonated water, served chilled | Cold |
 
-- Interactive Free Calculator & 120 Seasonal Day Master Profiles: [PillarsAtlas](https://pillarsatlas.com/)
-- Example Seasonal Profile (Jia Wood born in Early Spring / Yin Month): [Jia Wood Yin Day Master Guide](https://pillarsatlas.com/atlas/jia-wood-yin-day-master)
+**Practice.** A menu says “iced coffee with oat milk.” The [iced Americano reference](https://warmqiatlas.com/atlas/food-iced-americano/) and the [oat milk latte reference](https://warmqiatlas.com/atlas/food-oat-milk-latte/) describe different recipes. Record the order as a mixed preparation. Leave the exact classification blank if neither page matches.
 
----
+## Reporting an error
 
-## 2. Modern TCM Thermal Food Guide — Everyday Western Drinks & Meals
-
-Traditional Chinese Medicine dietary energetics evaluates both **physical temperature** (iced vs. warm) and **energetic thermal nature** (*Cold, Cool, Neutral, Warm, Hot*).
-
-| Everyday Item | Typical TCM Thermal Tendency | Practical Adjustment for Cold/Bloating-Prone Constitutions |
-|---|---|---|
-| Iced Americano | Mildly warm bean, cold constriction from ice | Switch first morning cup to warm Americano after food |
-| Cold-Pressed Green Juice | Strongly cooling & raw | Pair with warm broth or ginger tea instead of empty stomach |
-| Iced Oat Matcha Latte | Cooling tea + potentially damp cold milk | Try warm roasted oolong or hot ginger-lemon tea |
-| Hot Ginger Lemon Tea | Gently warming & aromatic | Ideal morning anchor in cool or damp weather |
-
-- Free 150+ Western Food Thermal Lookup & Constitution Quiz: [WarmQiAtlas](https://warmqiatlas.com/)
-- Detailed Breakdown: [Iced Americano TCM Thermal Profile](https://warmqiatlas.com/atlas/iced-americano)
+For a chart entry, include the printed character, column and displayed translation. For a beverage, include the ingredients, serving temperature and reference URL. State which field looks wrong and propose a correction. Leave out birth records, medical history and photographs containing personal data.
